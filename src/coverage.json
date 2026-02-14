@@ -1,0 +1,321 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T11:35:36.131Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 11,
+    "implemented": 11,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create a responsive React + TypeScript + Tailwind multi-page marketing website for “Braj Raj Eco-Interiors” with top-level navigation routes/pages: Home, Services, Our Work, About Us, Contact.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/Home.tsx",
+          "frontend/src/pages/Services.tsx",
+          "frontend/src/pages/OurWork.tsx",
+          "frontend/src/pages/AboutUs.tsx",
+          "frontend/src/pages/Contact.tsx",
+          "frontend/src/components/SiteLayout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/Home.tsx",
+          "frontend/src/pages/Services.tsx",
+          "frontend/src/pages/OurWork.tsx",
+          "frontend/src/pages/AboutUs.tsx",
+          "frontend/src/pages/Contact.tsx",
+          "frontend/src/components/SiteLayout.tsx"
+        ]
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Ensure the project runs as a standard Internet Computer React+Motoko template app and include clear local run instructions (including how to start the frontend and how to deploy locally with dfx) in a README.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/README.md"
+        ],
+        "matchedFiles": [
+          "frontend/README.md"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Add generated static image assets (logo, hero background, and gallery placeholders) into the frontend’s static public assets directory and render them in the appropriate UI locations (hero background, header logo, gallery grid).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/braj-raj-logo.dim_512x512.png",
+          "frontend/public/assets/generated/hero-mud-wall.dim_1920x1080.jpg",
+          "frontend/public/assets/generated/work-gallery-1.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-2.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-3.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-4.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-5.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-6.dim_1200x900.jpg",
+          "frontend/src/components/SiteHeader.tsx",
+          "frontend/src/components/HeroSection.tsx",
+          "frontend/src/components/WorkGallery.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/braj-raj-logo.dim_512x512.png",
+          "frontend/public/assets/generated/hero-mud-wall.dim_1920x1080.jpg",
+          "frontend/public/assets/generated/work-gallery-1.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-2.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-3.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-4.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-5.dim_1200x900.jpg",
+          "frontend/public/assets/generated/work-gallery-6.dim_1200x900.jpg",
+          "frontend/src/components/SiteHeader.tsx",
+          "frontend/src/components/HeroSection.tsx",
+          "frontend/src/components/WorkGallery.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Implement a sitewide header with: left-aligned logo, navigation menu items (Home, Services, Our Work, About Us, Contact), and a top-right “Call Now” button that uses a tel: link (use a clearly marked placeholder phone number that can be replaced).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/SiteHeader.tsx",
+          "frontend/src/components/SiteLayout.tsx",
+          "frontend/src/lib/siteConfig.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/SiteHeader.tsx",
+          "frontend/src/components/SiteLayout.tsx",
+          "frontend/src/lib/siteConfig.ts"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Design and implement a consistent “Sattvic, Rustic, Earthy, and Vedic” visual theme across the entire site using the specified palette (Terracotta Red, warm taupe/brown, Turmeric Yellow, Saffron accents) with ample whitespace, serif headings + sans-serif body typography, and coherent spacing/components.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/Typography.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/Typography.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Build the Home page hero section with the exact headline and sub-headline text provided, a high-quality rustic background image (mud wall texture/traditional motifs or peaceful ashram scene), and a primary CTA button labeled “Book a Consultation”.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Home.tsx",
+          "frontend/src/components/HeroSection.tsx",
+          "frontend/src/components/assets.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Home.tsx",
+          "frontend/src/components/HeroSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Add a Services section (and a dedicated Services page) that presents three service offerings with clear titles and descriptions: (1) Ashram & Temple Seva, (2) Eco-Hotels & Resorts, (3) Residential Havens; and show highlighted feature badges: “Stable for 2+ Years”, “Odor-free”, “Natural Insulation”, “Handcrafted by Brajwasis”.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ServicesSection.tsx",
+          "frontend/src/pages/Services.tsx",
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ServicesSection.tsx",
+          "frontend/src/pages/Services.tsx",
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Create an “Our Work” page featuring a responsive gallery grid of high-quality project photos (use provided/generated placeholder assets initially) including a mix of texture close-ups and wide room shots; include a Testimonials section with 2–4 testimonials from ashram heads/homeowners emphasizing professionalism and timely delivery (use English placeholder quotes).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/OurWork.tsx",
+          "frontend/src/components/WorkGallery.tsx",
+          "frontend/src/components/Testimonials.tsx",
+          "frontend/src/components/assets.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/OurWork.tsx",
+          "frontend/src/components/WorkGallery.tsx",
+          "frontend/src/components/Testimonials.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Create an “About Us” page describing the mission: empowering the professional ladies of Vrindavan, preserving the Vedic art of gobar mitti plastering, and emphasizing punctuality and skilled craftsmanship (English copy).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/AboutUs.tsx",
+          "frontend/src/components/SiteLayout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/AboutUs.tsx",
+          "frontend/src/components/SiteLayout.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Create a “Contact” page and a contact/booking section that includes a form with fields: Name, Location (Vrindavan/Gokul/etc.), Service Type, Phone Number; display a clearly visible support phone line; and include a prominent “Chat on WhatsApp” button that opens a WhatsApp chat link (use a placeholder phone number formatted for replacement).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Contact.tsx",
+          "frontend/src/components/ContactForm.tsx",
+          "frontend/src/lib/siteConfig.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Contact.tsx",
+          "frontend/src/components/ContactForm.tsx",
+          "frontend/src/lib/siteConfig.ts"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Add a sitewide footer with copyright text and social media links (use placeholder URLs) and ensure it appears across all pages.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/SiteFooter.tsx",
+          "frontend/src/components/SiteLayout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/SiteFooter.tsx",
+          "frontend/src/components/SiteLayout.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/README.md",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/braj-raj-logo.dim_512x512.png",
+    "frontend/public/assets/generated/hero-mud-wall.dim_1920x1080.jpg",
+    "frontend/public/assets/generated/work-gallery-1.dim_1200x900.jpg",
+    "frontend/public/assets/generated/work-gallery-2.dim_1200x900.jpg",
+    "frontend/public/assets/generated/work-gallery-3.dim_1200x900.jpg",
+    "frontend/public/assets/generated/work-gallery-4.dim_1200x900.jpg",
+    "frontend/public/assets/generated/work-gallery-5.dim_1200x900.jpg",
+    "frontend/public/assets/generated/work-gallery-6.dim_1200x900.jpg",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/ContactForm.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/ServicesSection.tsx",
+    "frontend/src/components/SiteFooter.tsx",
+    "frontend/src/components/SiteHeader.tsx",
+    "frontend/src/components/SiteLayout.tsx",
+    "frontend/src/components/Testimonials.tsx",
+    "frontend/src/components/Typography.tsx",
+    "frontend/src/components/WorkGallery.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/lib/assets.ts",
+    "frontend/src/lib/siteConfig.ts",
+    "frontend/src/lib/utils.ts",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AboutUs.tsx",
+    "frontend/src/pages/Contact.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/OurWork.tsx",
+    "frontend/src/pages/Services.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

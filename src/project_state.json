@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a responsive eco-spiritual marketing website for “Braj Raj Eco-Interiors” using React + TypeScript + Tailwind, with multi-page navigation (Home, Services, Our Work, About, Contact) and strong conversion CTAs (Call Now, Book Consultation, WhatsApp chat) targeted to ashrams, hotels, and homes in the Braj region.",
+  "architectural_notes": [
+    "Use React + TypeScript with Tailwind CSS (mobile-first responsive design) to implement the requested multi-page marketing website."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Earthy Vedic brand logo with subtle traditional motif, terracotta/taupe palette (braj-raj-logo.dim_512x512.png)\n- Textured mud wall background with gentle traditional Indian motif, warm natural lighting (hero-mud-wall.dim_1920x1080.jpg)\n- Rustic eco interior room photo-style placeholder, wide angle (work-gallery-1.dim_1200x900.jpg)\n- Rustic eco interior room photo-style placeholder, wide angle (work-gallery-2.dim_1200x900.jpg)\n- Mud wall texture close-up with handcrafted plaster details (work-gallery-3.dim_1200x900.jpg)\n- Mud wall texture close-up with handcrafted plaster details (work-gallery-4.dim_1200x900.jpg)\n- Peaceful ashram interior photo-style placeholder with earthy tones (work-gallery-5.dim_1200x900.jpg)\n- Rustic room corner detail with natural plaster and soft light (work-gallery-6.dim_1200x900.jpg)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-react-typescript-tailwind-multi-page-marketing-website-for-braj-raj-eco-interiors-with-top-level-navigation-routes-pages-home-services-our-work-about-us-contact",
+      "title": "Create a responsive React + TypeScript + Tailwind multi-page marketing website for “Braj Raj Eco-Interiors” with top-level navigation routes/pages: Home, Services, Our Work, About Us, Contact.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-sitewide-header-with-left-aligned-logo-navigation-menu-items-home-services-our-work-about-us-contact-and-a-top-right-call-now-button-that-uses-a-tel-link-use-a-clearly-marked-placeholder-phone-number-that-can-be-replaced",
+      "title": "Implement a sitewide header with: left-aligned logo, navigation menu items (Home, Services, Our Work, About Us, Contact), and a top-right “Call Now” button that uses a tel: link (use a clearly marked placeholder phone number that can be replaced).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-implement-a-consistent-sattvic-rustic-earthy-and-vedic-visual-theme-across-the-entire-site-using-the-specified-palette-terracotta-red-warm-taupe-brown-turmeric-yellow-saffron-accents-with-ample-whitespace-serif-headings-sans-serif-body-typography-and-coherent-spacing-components",
+      "title": "Design and implement a consistent “Sattvic, Rustic, Earthy, and Vedic” visual theme across the entire site using the specified palette (Terracotta Red, warm taupe/brown, Turmeric Yellow, Saffron accents) with ample whitespace, serif headings + sans-serif body typography, and coherent spacing/components.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-hero-section-with-the-exact-headline-and-sub-headline-text-provided-a-high-quality-rustic-background-image-mud-wall-texture-traditional-motifs-or-peaceful-ashram-scene-and-a-primary-cta-button-labeled-book-a-consultation",
+      "title": "Build the Home page hero section with the exact headline and sub-headline text provided, a high-quality rustic background image (mud wall texture/traditional motifs or peaceful ashram scene), and a primary CTA button labeled “Book a Consultation”.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-services-section-and-a-dedicated-services-page-that-presents-three-service-offerings-with-clear-titles-and-descriptions-1-ashram-temple-seva-2-eco-hotels-resorts-3-residential-havens-and-show-highlighted-feature-badges-stable-for-2-years-odor-free-natural-insulation-handcrafted-by-brajwasis",
+      "title": "Add a Services section (and a dedicated Services page) that presents three service offerings with clear titles and descriptions: (1) Ashram & Temple Seva, (2) Eco-Hotels & Resorts, (3) Residential Havens; and show highlighted feature badges: “Stable for 2+ Years”, “Odor-free”, “Natural Insulation”, “Handcrafted by Brajwasis”.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-our-work-page-featuring-a-responsive-gallery-grid-of-high-quality-project-photos-use-provided-generated-placeholder-assets-initially-including-a-mix-of-texture-close-ups-and-wide-room-shots-include-a-testimonials-section-with-2-4-testimonials-from-ashram-heads-homeowners-emphasizing-professionalism-and-timely-delivery-use-english-placeholder-quotes",
+      "title": "Create an “Our Work” page featuring a responsive gallery grid of high-quality project photos (use provided/generated placeholder assets initially) including a mix of texture close-ups and wide room shots; include a Testimonials section with 2–4 testimonials from ashram heads/homeowners emphasizing professionalism and timely delivery (use English placeholder quotes).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-page-describing-the-mission-empowering-the-professional-ladies-of-vrindavan-preserving-the-vedic-art-of-gobar-mitti-plastering-and-emphasizing-punctuality-and-skilled-craftsmanship-english-copy",
+      "title": "Create an “About Us” page describing the mission: empowering the professional ladies of Vrindavan, preserving the Vedic art of gobar mitti plastering, and emphasizing punctuality and skilled craftsmanship (English copy).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-page-and-a-contact-booking-section-that-includes-a-form-with-fields-name-location-vrindavan-gokul-etc-service-type-phone-number-display-a-clearly-visible-support-phone-line-and-include-a-prominent-chat-on-whatsapp-button-that-opens-a-whatsapp-chat-link-use-a-placeholder-phone-number-formatted-for-replacement",
+      "title": "Create a “Contact” page and a contact/booking section that includes a form with fields: Name, Location (Vrindavan/Gokul/etc.), Service Type, Phone Number; display a clearly visible support phone line; and include a prominent “Chat on WhatsApp” button that opens a WhatsApp chat link (use a placeholder phone number formatted for replacement).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-sitewide-footer-with-copyright-text-and-social-media-links-use-placeholder-urls-and-ensure-it-appears-across-all-pages",
+      "title": "Add a sitewide footer with copyright text and social media links (use placeholder URLs) and ensure it appears across all pages.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-project-runs-as-a-standard-internet-computer-react-motoko-template-app-and-include-clear-local-run-instructions-including-how-to-start-the-frontend-and-how-to-deploy-locally-with-dfx-in-a-readme",
+      "title": "Ensure the project runs as a standard Internet Computer React+Motoko template app and include clear local run instructions (including how to start the frontend and how to deploy locally with dfx) in a README.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-logo-hero-background-and-gallery-placeholders-into-the-frontend-s-static-public-assets-directory-and-render-them-in-the-appropriate-ui-locations-hero-background-header-logo-gallery-grid",
+      "title": "Add generated static image assets (logo, hero background, and gallery placeholders) into the frontend’s static public assets directory and render them in the appropriate UI locations (hero background, header logo, gallery grid).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create React + TypeScript + Tailwind multi-page site (Home, Services, Our Work, About, Contact) for Braj Raj Eco-Interiors with responsive header nav and Call Now button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement Home page hero section with headline/subheadline, background image, and primary CTA “Book a Consultation” in a sattvic rustic earthy Vedic design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add Services section highlighting three service offerings and key feature badges (Stable 2+ Years, Odor-free, Natural Insulation, Handcrafted by Brajwasis)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add Our Work gallery grid and Testimonials section with responsive layout for photos and quotes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add About Us content emphasizing mission (empowering Vrindavan ladies, preserving Vedic gobar mitti art) and professionalism/punctuality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add Contact & Booking form (Name, Location, Service Type, Phone) plus clearly displayed support line and prominent “Chat on WhatsApp” button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add sitewide footer with copyright and social media links",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Provide a runnable preview link/build output for the completed website",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Braj Raj Eco-Interiors",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

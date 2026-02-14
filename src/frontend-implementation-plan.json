@@ -1,0 +1,338 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Braj Raj Eco-Interiors responsive multi-page marketing website (React + TS + Tailwind)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement multi-page SPA routes/pages (Home, Services, Our Work, About Us, Contact) with responsive navigation using React + TypeScript + Tailwind.",
+      "acceptanceCriteria": [
+        "Site provides distinct pages/routes for Home, Services, Our Work, About Us, and Contact",
+        "Navigation between pages works on desktop and mobile without full page reload",
+        "All pages are responsive and usable on mobile-first layouts"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the SPA shell and client-side routing for Home, Services, Our Work, About Us, and Contact using a router; wrap all routes in a shared layout so navigation does not trigger full page reload."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create the Home page view component (mobile-first) and wire it to the Home route."
+        },
+        {
+          "path": "frontend/src/pages/Services.tsx",
+          "operation": "create",
+          "description": "Create the Services page view component (mobile-first) and wire it to the Services route."
+        },
+        {
+          "path": "frontend/src/pages/OurWork.tsx",
+          "operation": "create",
+          "description": "Create the Our Work page view component (mobile-first) and wire it to the Our Work route."
+        },
+        {
+          "path": "frontend/src/pages/AboutUs.tsx",
+          "operation": "create",
+          "description": "Create the About Us page view component (mobile-first) and wire it to the About Us route."
+        },
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create the Contact page view component (mobile-first) and wire it to the Contact route."
+        },
+        {
+          "path": "frontend/src/components/SiteLayout.tsx",
+          "operation": "create",
+          "description": "Create a shared SiteLayout component that renders the sitewide Header + main content + Footer and is used by all routes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add a sitewide header with logo, primary navigation links, mobile-collapsing menu, and a prominent tel: “Call Now” button.",
+      "acceptanceCriteria": [
+        "Header is visible on all pages",
+        "“Call Now” button uses a tel: link and is prominent on mobile",
+        "Navigation collapses appropriately on small screens (e.g., hamburger/menu sheet) and remains accessible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SiteHeader.tsx",
+          "operation": "create",
+          "description": "Implement the sitewide header with left-aligned logo image, nav links (Home, Services, Our Work, About Us, Contact), and a top-right “Call Now” tel: button using a clearly marked placeholder number. Use shadcn-ui components (e.g., Button + Sheet/Drawer for the mobile hamburger menu) to ensure accessible collapsing navigation; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/SiteLayout.tsx",
+          "operation": "modify",
+          "description": "Render SiteHeader at the top of the layout so it appears on all pages and the header navigation is consistently available."
+        },
+        {
+          "path": "frontend/src/lib/siteConfig.ts",
+          "operation": "create",
+          "description": "Centralize replaceable constants for the placeholder phone number (tel:) and WhatsApp click-to-chat number so header and contact page stay in sync."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Apply a consistent Sattvic/Rustic/Earthy/Vedic theme across the site with the specified palette, serif headings + sans body typography, strong readability, and coherent spacing.",
+      "acceptanceCriteria": [
+        "All pages share the same color tokens, typography scale, and component styling",
+        "No blue/purple primary theme colors are introduced",
+        "Text contrast is readable (headings and body) and layout uses generous whitespace"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Define global design tokens (CSS variables) for the terracotta/taupe/turmeric/saffron palette, base typography (serif headings + sans body), and default background/foreground colors; apply consistent spacing and readable contrast sitewide."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with font families (serif for headings, sans for body) and any needed token mappings so components can use consistent utility classes without introducing off-palette blues/purples."
+        },
+        {
+          "path": "frontend/src/components/Typography.tsx",
+          "operation": "create",
+          "description": "Create small, reusable typography wrappers (e.g., H1/H2/Lead) to keep headings/body styles consistent across pages without duplicating class strings."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build the Home hero section with the exact provided headline/subheadline, a rustic background image, and a primary “Book a Consultation” CTA.",
+      "acceptanceCriteria": [
+        "Home hero displays the exact headline/subheadline strings (English)",
+        "Hero includes a background image and remains legible on mobile",
+        "“Book a Consultation” CTA is visually primary and clickable"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Implement the hero section with the exact headline “Bring the Sanctity of Braj Raj into Your Home.” and sub-headline “Authentic Gobar Mitti wall plastering by the skilled professional ladies of Vrindavan. Eco-friendly, spiritual, and durable.” Add a primary “Book a Consultation” CTA (linking to the Contact route or the Contact/booking section) and ensure text stays legible over the background on mobile."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create a reusable HeroSection component that applies the background image and consistent overlay/spacing rules; use it from Home to keep layout coherent."
+        },
+        {
+          "path": "frontend/src/components/assets.ts",
+          "operation": "create",
+          "description": "Add a small asset map helper exporting static public asset paths (including the hero background) to avoid scattering strings across components."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement Services content as a Home-accessible section and a dedicated Services page with three offerings and four highlighted feature badges.",
+      "acceptanceCriteria": [
+        "Services content appears on the Services page and is also accessible from Home (section or link)",
+        "All four feature badges appear and are styled consistently",
+        "Layout is responsive (cards/grid stack on mobile)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ServicesSection.tsx",
+          "operation": "create",
+          "description": "Create a ServicesSection that renders the three offerings (Ashram & Temple Seva, Eco-Hotels & Resorts, Residential Havens) and displays the four feature badges (“Stable for 2+ Years”, “Odor-free”, “Natural Insulation”, “Handcrafted by Brajwasis”). Use shadcn-ui components such as Card/Badge for consistent styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/Services.tsx",
+          "operation": "modify",
+          "description": "Compose the dedicated Services page using the shared ServicesSection component and add page-specific intro copy consistent with the theme."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Add a Services section on Home by composing ServicesSection (or add a prominent link/CTA to the Services route) so the content is accessible from Home."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create an Our Work page with a responsive gallery grid using static placeholder images and a testimonials section (2–4 items).",
+      "acceptanceCriteria": [
+        "Our Work page contains a responsive image grid that works on mobile and desktop",
+        "Testimonials section is present with at least 2 testimonials and attribution placeholders",
+        "Images are loaded from static frontend assets (not via backend)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/OurWork.tsx",
+          "operation": "modify",
+          "description": "Implement the Our Work page with a responsive gallery grid that uses static images from frontend/public/assets/generated and includes both texture close-ups and wide room shots. Add a Testimonials section with 2–4 English placeholder quotes and attributions emphasizing professionalism and timely delivery."
+        },
+        {
+          "path": "frontend/src/components/WorkGallery.tsx",
+          "operation": "create",
+          "description": "Create a WorkGallery component for the responsive grid layout and image rendering (static assets only) with accessible alt text and responsive sizing."
+        },
+        {
+          "path": "frontend/src/components/Testimonials.tsx",
+          "operation": "create",
+          "description": "Create a Testimonials component rendering 2–4 testimonials consistently (cards/quotes). Use shadcn-ui components such as Card for layout consistency; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/assets.ts",
+          "operation": "modify",
+          "description": "Add the gallery image asset paths (work-gallery-1..6) to the shared asset map so Our Work can reference generated images consistently."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create an About Us page describing the mission (empower Vrindavan professional ladies, preserve Vedic art of gobar mitti plastering, punctuality and craftsmanship) in English.",
+      "acceptanceCriteria": [
+        "About Us page exists and includes the stated mission points",
+        "Copy is in English and matches the requested themes (eco-friendly, spiritual heritage)",
+        "Page uses the same sitewide header/footer and theme styles"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutUs.tsx",
+          "operation": "modify",
+          "description": "Add English mission-focused copy covering: empowering professional ladies of Vrindavan, preserving the Vedic art of gobar mitti plastering, and emphasizing punctuality and skilled craftsmanship; keep layout consistent with the site theme and spacing system."
+        },
+        {
+          "path": "frontend/src/components/SiteLayout.tsx",
+          "operation": "modify",
+          "description": "Ensure About Us is rendered within the shared layout so the sitewide header/footer and theme styling are applied consistently."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create a Contact page with a booking form (Name, Location, Service Type, Phone Number), visible support phone line, and a prominent WhatsApp chat button using a placeholder number.",
+      "acceptanceCriteria": [
+        "Form contains all required fields and validates minimally (e.g., required fields, phone input)",
+        "Support line phone number is displayed clearly on the Contact page",
+        "WhatsApp button opens wa.me or WhatsApp click-to-chat URL in a new tab/window"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "modify",
+          "description": "Implement the Contact page booking section with required fields (Name, Location, Service Type, Phone Number), minimal client-side validation, and a frontend-only submit confirmation (no persistence). Display the support line clearly and add a prominent “Chat on WhatsApp” button linking to WhatsApp click-to-chat in a new tab using a replaceable placeholder number."
+        },
+        {
+          "path": "frontend/src/components/ContactForm.tsx",
+          "operation": "create",
+          "description": "Create a reusable ContactForm component for the required fields, basic validation, and success feedback. Use shadcn-ui form primitives (e.g., Input, Select, Button) to keep styling consistent; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/lib/siteConfig.ts",
+          "operation": "modify",
+          "description": "Add/confirm WhatsApp click-to-chat base URL + placeholder number formatting and shared support phone values for consistent reuse across header and contact page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add a sitewide responsive footer with copyright text and placeholder social links, visible across all pages.",
+      "acceptanceCriteria": [
+        "Footer appears on every page",
+        "Footer includes copyright line and at least 2 social link placeholders",
+        "Footer layout is responsive and consistent with the theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SiteFooter.tsx",
+          "operation": "create",
+          "description": "Create a responsive site footer with copyright text for Braj Raj Eco-Interiors and at least 2 placeholder social links (e.g., Instagram, Facebook), styled to match the earthy theme."
+        },
+        {
+          "path": "frontend/src/components/SiteLayout.tsx",
+          "operation": "modify",
+          "description": "Render SiteFooter at the bottom of the shared layout so it appears across all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Provide clear local run instructions for the Internet Computer template app (frontend start and local dfx deploy), ensuring the marketing site runs without backend persistence.",
+      "acceptanceCriteria": [
+        "A README is present with step-by-step local setup/run instructions",
+        "App builds successfully and the frontend renders all pages when running locally",
+        "No backend persistence is required for the contact form (submit can be a frontend-only confirmation unless otherwise specified)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/README.md",
+          "operation": "create",
+          "description": "Add step-by-step local run instructions including prerequisites, installing dependencies, starting the frontend dev server, and running a local Internet Computer environment with dfx for local deploy. Explicitly note the contact form is frontend-only (no persistence) per requirements."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add and render generated static images (logo, hero background, gallery placeholders) from frontend/public/assets/generated in the header, hero, and gallery grid.",
+      "acceptanceCriteria": [
+        "Generated images are stored under frontend/public/assets/generated and referenced directly by the frontend",
+        "Header displays the logo image",
+        "Home hero uses the hero background image and Our Work uses the gallery images"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/braj-raj-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated brand logo asset to the static public directory so the header can render it directly."
+        },
+        {
+          "path": "frontend/public/assets/generated/hero-mud-wall.dim_1920x1080.jpg",
+          "operation": "create",
+          "description": "Add the generated hero background image asset to the static public directory so the Home hero can render it directly."
+        },
+        {
+          "path": "frontend/public/assets/generated/work-gallery-1.dim_1200x900.jpg",
+          "operation": "create",
+          "description": "Add generated gallery placeholder image 1 to the static public directory for use in the Our Work gallery grid."
+        },
+        {
+          "path": "frontend/public/assets/generated/work-gallery-2.dim_1200x900.jpg",
+          "operation": "create",
+          "description": "Add generated gallery placeholder image 2 to the static public directory for use in the Our Work gallery grid."
+        },
+        {
+          "path": "frontend/public/assets/generated/work-gallery-3.dim_1200x900.jpg",
+          "operation": "create",
+          "description": "Add generated gallery placeholder image 3 to the static public directory for use in the Our Work gallery grid."
+        },
+        {
+          "path": "frontend/public/assets/generated/work-gallery-4.dim_1200x900.jpg",
+          "operation": "create",
+          "description": "Add generated gallery placeholder image 4 to the static public directory for use in the Our Work gallery grid."
+        },
+        {
+          "path": "frontend/public/assets/generated/work-gallery-5.dim_1200x900.jpg",
+          "operation": "create",
+          "description": "Add generated gallery placeholder image 5 to the static public directory for use in the Our Work gallery grid."
+        },
+        {
+          "path": "frontend/public/assets/generated/work-gallery-6.dim_1200x900.jpg",
+          "operation": "create",
+          "description": "Add generated gallery placeholder image 6 to the static public directory for use in the Our Work gallery grid."
+        },
+        {
+          "path": "frontend/src/components/SiteHeader.tsx",
+          "operation": "modify",
+          "description": "Wire the logo image from frontend/public/assets/generated/braj-raj-logo.dim_512x512.png into the header logo slot (with accessible alt text)."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Wire the hero background image from frontend/public/assets/generated/hero-mud-wall.dim_1920x1080.jpg into the Home hero background rendering (ensuring legibility via overlay/contrast)."
+        },
+        {
+          "path": "frontend/src/components/WorkGallery.tsx",
+          "operation": "modify",
+          "description": "Wire the gallery grid to render the static images from: frontend/public/assets/generated/work-gallery-1.dim_1200x900.jpg, work-gallery-2.dim_1200x900.jpg, work-gallery-3.dim_1200x900.jpg, work-gallery-4.dim_1200x900.jpg, work-gallery-5.dim_1200x900.jpg, work-gallery-6.dim_1200x900.jpg."
+        }
+      ]
+    }
+  ]
+}

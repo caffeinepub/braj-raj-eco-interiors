@@ -1,0 +1,108 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T11:35:36.128Z",
+  "summary": "The diff adds a React/Tailwind multi-page marketing site skeleton with TanStack Router routes, a sitewide layout (header/footer), services section, gallery/testimonials components, and an earthy theme via CSS variables. However, several BuildRequest items cannot be verified from the provided diff summary (notably Home/Services/Our Work/Contact page contents, README instructions, and presence of generated image files). The diff also introduces some unrequested template/branding features (caffeine.ai footer attribution, backend greet/query + greeting query hook).",
+  "missing_requirements": [
+    {
+      "id": "REQ-4",
+      "requirement": "Home page hero section must include the exact provided headline and sub-headline text and a primary CTA button labeled “Book a Consultation”.",
+      "reason": "Hero background component is present, but the Home page implementation (where the exact headline/subheadline strings and CTA would appear) is not shown in the diff summary, so this cannot be confirmed.",
+      "evidence": [
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/pages/Home (not shown in diff summary)"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "requirement": "Our Work page must include a responsive gallery grid of project photos and a testimonials section with 2–4 testimonials and attribution placeholders; images must load from static frontend assets.",
+      "reason": "Gallery and Testimonials components exist, but the Our Work page itself is not shown, so it’s not verifiable that the page actually renders both sections and uses static assets there.",
+      "evidence": [
+        "frontend/src/components/WorkGallery.tsx",
+        "frontend/src/components/Testimonials.tsx",
+        "frontend/src/pages/OurWork (not shown in diff summary)"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "requirement": "Contact page must show required form fields (Name, Location, Service Type, Phone Number) with minimal validation, display a support phone line, and include a prominent “Chat on WhatsApp” button opening a wa.me link in a new tab/window.",
+      "reason": "A ContactForm component exists and includes the required fields (at least in the visible portion), but the Contact page implementation (support line + WhatsApp button/link behavior) is not shown, and the ContactForm file is truncated before phone field completion and any WhatsApp UI.",
+      "evidence": [
+        "frontend/src/components/ContactForm.tsx",
+        "frontend/src/lib/siteConfig.ts",
+        "frontend/src/pages/Contact (not shown in diff summary)"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "requirement": "Include clear local run instructions in a README (how to start frontend and deploy locally with dfx).",
+      "reason": "No README file is shown as added/modified in the diff summary.",
+      "evidence": [
+        "<file-diff>: Added files list does not include README.md"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "requirement": "Add generated static image assets under frontend/public/assets/generated and render them in header logo, hero background, and gallery grid.",
+      "reason": "Frontend code references the expected asset paths, but the diff summary does not show any files added under frontend/public/assets/generated (and notes omitted files), so presence of actual image assets cannot be confirmed from available evidence.",
+      "evidence": [
+        "frontend/src/components/SiteHeader.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/WorkGallery.tsx",
+        "frontend/src/lib/assets.ts",
+        "<file-diff>: Omitted files due to limits: added=11"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Footer includes “Built with … caffeine.ai” attribution link with UTM parameters.",
+      "reason": "BuildRequest only asked for copyright text and social media placeholder links; it did not request third-party attribution/branding.",
+      "evidence": [
+        "frontend/src/components/SiteFooter.tsx"
+      ]
+    },
+    {
+      "description": "Backend exposes a greet(name) query method and frontend includes a useGreeting react-query hook.",
+      "reason": "BuildRequest is for a marketing site with no backend persistence needed; no greeting API or data fetching feature was requested.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    }
+  ],
+  "confidence": 0.67,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/README.md",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ContactForm.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/ServicesSection.tsx",
+    "frontend/src/components/SiteFooter.tsx",
+    "frontend/src/components/SiteHeader.tsx",
+    "frontend/src/components/SiteLayout.tsx",
+    "frontend/src/components/Testimonials.tsx",
+    "frontend/src/components/Typography.tsx",
+    "frontend/src/components/WorkGallery.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/lib/assets.ts",
+    "frontend/src/lib/siteConfig.ts",
+    "frontend/src/lib/utils.ts",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AboutUs.tsx",
+    "frontend/src/pages/Contact.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/OurWork.tsx",
+    "frontend/src/pages/Services.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

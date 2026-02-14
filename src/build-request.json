@@ -1,0 +1,247 @@
+{
+  "kind": "build_request",
+  "title": "Build Braj Raj Eco-Interiors responsive multi-page marketing website",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive React + TypeScript + Tailwind multi-page marketing website for “Braj Raj Eco-Interiors” with top-level navigation routes/pages: Home, Services, Our Work, About Us, Contact.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-4"
+        ],
+        "quotes": [
+          "Build a responsive, multi-page HTML website for a service called \"Braj Raj Eco-Interiors\"",
+          "Should I convert your design into a React/Tailwind multi-page site...? User: yes please do"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site provides distinct pages/routes for Home, Services, Our Work, About Us, and Contact",
+        "Navigation between pages works on desktop and mobile without full page reload",
+        "All pages are responsive and usable on mobile-first layouts"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a sitewide header with: left-aligned logo, navigation menu items (Home, Services, Our Work, About Us, Contact), and a top-right “Call Now” button that uses a tel: link (use a clearly marked placeholder phone number that can be replaced).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Header: Logo (left), Navigation Menu (Home, Services, Our Work, About Us, Contact), and a \"Call Now\" button in the top right"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header is visible on all pages",
+        "“Call Now” button uses a tel: link and is prominent on mobile",
+        "Navigation collapses appropriately on small screens (e.g., hamburger/menu sheet) and remains accessible"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Design and implement a consistent “Sattvic, Rustic, Earthy, and Vedic” visual theme across the entire site using the specified palette (Terracotta Red, warm taupe/brown, Turmeric Yellow, Saffron accents) with ample whitespace, serif headings + sans-serif body typography, and coherent spacing/components.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Theme: Sattvic, Rustic, Earthy, and Vedic.",
+          "Color Palette: Use natural tones—Terracotta Red, Cow Dung Brown (warm taupe), Turmeric Yellow, and Saffron accents.",
+          "Typography: clean, readable serif fonts for headings (traditional feel) and sans-serif for body text."
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages share the same color tokens, typography scale, and component styling",
+        "No blue/purple primary theme colors are introduced",
+        "Text contrast is readable (headings and body) and layout uses generous whitespace"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build the Home page hero section with the exact headline and sub-headline text provided, a high-quality rustic background image (mud wall texture/traditional motifs or peaceful ashram scene), and a primary CTA button labeled “Book a Consultation”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Headline: \"Bring the Sanctity of Braj Raj into Your Home.\"",
+          "Sub-headline: \"Authentic Gobar Mitti wall plastering by the skilled professional ladies of Vrindavan. Eco-friendly, spiritual, and durable.\"",
+          "CTA Button: \"Book a Consultation.\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home hero displays the exact headline/subheadline strings (English)",
+        "Hero includes a background image and remains legible on mobile",
+        "“Book a Consultation” CTA is visually primary and clickable"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a Services section (and a dedicated Services page) that presents three service offerings with clear titles and descriptions: (1) Ashram & Temple Seva, (2) Eco-Hotels & Resorts, (3) Residential Havens; and show highlighted feature badges: “Stable for 2+ Years”, “Odor-free”, “Natural Insulation”, “Handcrafted by Brajwasis”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Services Section:",
+          "Service 1: Ashram & Temple Seva",
+          "Service 2: Eco-Hotels & Resorts",
+          "Service 3: Residential Havens",
+          "Key Feature to Highlight: \"Stable for 2+ Years,\" \"Odor-free,\" \"Natural Insulation,\" and \"Handcrafted by Brajwasis.\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services content appears on the Services page and is also accessible from Home (section or link)",
+        "All four feature badges appear and are styled consistently",
+        "Layout is responsive (cards/grid stack on mobile)"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create an “Our Work” page featuring a responsive gallery grid of high-quality project photos (use provided/generated placeholder assets initially) including a mix of texture close-ups and wide room shots; include a Testimonials section with 2–4 testimonials from ashram heads/homeowners emphasizing professionalism and timely delivery (use English placeholder quotes).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Gallery/Testimonials Section: A grid layout displaying high-quality photos of finished rooms (texture close-ups, wide angles of rooms).",
+          "Testimonials from Ashram heads or homeowners praising the \"professionalism\" and \"timely delivery.\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Our Work page contains a responsive image grid that works on mobile and desktop",
+        "Testimonials section is present with at least 2 testimonials and attribution placeholders",
+        "Images are loaded from static frontend assets (not via backend)"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create an “About Us” page describing the mission: empowering the professional ladies of Vrindavan, preserving the Vedic art of gobar mitti plastering, and emphasizing punctuality and skilled craftsmanship (English copy).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "About Us Section: Highlight the mission: Empowering the professional ladies of Vrindavan and preserving the Vedic art of cow dung plastering. emphasizing punctuality and skilled craftsmanship."
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Us page exists and includes the stated mission points",
+        "Copy is in English and matches the requested themes (eco-friendly, spiritual heritage)",
+        "Page uses the same sitewide header/footer and theme styles"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a “Contact” page and a contact/booking section that includes a form with fields: Name, Location (Vrindavan/Gokul/etc.), Service Type, Phone Number; display a clearly visible support phone line; and include a prominent “Chat on WhatsApp” button that opens a WhatsApp chat link (use a placeholder phone number formatted for replacement).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Contact & Booking Section: A simple form: Name, Location (Vrindavan/Gokul/etc.), Service Type, Phone Number.",
+          "Display support line number clearly.",
+          "Include a \"Chat on WhatsApp\" button (crucial for this region)."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form contains all required fields and validates minimally (e.g., required fields, phone input)",
+        "Support line phone number is displayed clearly on the Contact page",
+        "WhatsApp button opens wa.me or WhatsApp click-to-chat URL in a new tab/window"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add a sitewide footer with copyright text and social media links (use placeholder URLs) and ensure it appears across all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Include a footer with copyright and links to social media."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer appears on every page",
+        "Footer includes copyright line and at least 2 social link placeholders",
+        "Footer layout is responsive and consistent with the theme"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Ensure the project runs as a standard Internet Computer React+Motoko template app and include clear local run instructions (including how to start the frontend and how to deploy locally with dfx) in a README.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Please generate the code and a preview link for this website."
+        ]
+      },
+      "acceptanceCriteria": [
+        "A README is present with step-by-step local setup/run instructions",
+        "App builds successfully and the frontend renders all pages when running locally",
+        "No backend persistence is required for the contact form (submit can be a frontend-only confirmation unless otherwise specified)"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Add generated static image assets (logo, hero background, and gallery placeholders) into the frontend’s static public assets directory and render them in the appropriate UI locations (hero background, header logo, gallery grid).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Background: A high-quality image of a beautifully textured mud wall with traditional designs or a peaceful Ashram scene.",
+          "A grid layout displaying high-quality photos of finished rooms (texture close-ups, wide angles of rooms).",
+          "Header: Logo (left)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are stored under frontend/public/assets/generated and referenced directly by the frontend",
+        "Header displays the logo image",
+        "Home hero uses the hero background image and Our Work uses the gallery images"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Frontend must use React + TypeScript + Tailwind and the provided UI composition approach (do not edit any files under frontend/src/components/ui; compose them).",
+    "Do not modify files under frontend immutablePaths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui.",
+    "Backend must remain a single Motoko actor; do not introduce additional backend services or external databases.",
+    "Do not use third-party authentication beyond Internet Identity (not required for this marketing site)."
+  ],
+  "nonGoals": [
+    "Implementing a real WhatsApp Business API integration (button/link only).",
+    "Building a CMS/admin panel for managing gallery/testimonials.",
+    "Storing contact submissions in a database or sending emails/SMS via third-party services.",
+    "Real-time chat or WebSocket functionality.",
+    "Map/GPS/location services."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Earthy Vedic brand logo with subtle traditional motif, terracotta/taupe palette (braj-raj-logo.dim_512x512.png)",
+      "Textured mud wall background with gentle traditional Indian motif, warm natural lighting (hero-mud-wall.dim_1920x1080.jpg)",
+      "Rustic eco interior room photo-style placeholder, wide angle (work-gallery-1.dim_1200x900.jpg)",
+      "Rustic eco interior room photo-style placeholder, wide angle (work-gallery-2.dim_1200x900.jpg)",
+      "Mud wall texture close-up with handcrafted plaster details (work-gallery-3.dim_1200x900.jpg)",
+      "Mud wall texture close-up with handcrafted plaster details (work-gallery-4.dim_1200x900.jpg)",
+      "Peaceful ashram interior photo-style placeholder with earthy tones (work-gallery-5.dim_1200x900.jpg)",
+      "Rustic room corner detail with natural plaster and soft light (work-gallery-6.dim_1200x900.jpg)"
+    ],
+    "edits": []
+  }
+}
